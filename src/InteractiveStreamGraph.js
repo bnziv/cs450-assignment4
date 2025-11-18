@@ -171,7 +171,7 @@ class InteractiveStreamGraph extends Component {
 
     const legend = svg.append("g")
       .attr("class", "legend")
-      .attr("transform", `translate(${width + margin.left + 50},${margin.top + 150})`);
+      .attr("transform", `translate(${width + margin.left + 40},${margin.top + 150})`);
 
     
     llmModels.reverse().forEach((model, i) => {
